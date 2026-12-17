@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>King Dhaba</title>
+<meta name="description" content="King Dhaba, an Indian family restaurant serving authentic flavours, dine-in, takeaway, delivery and catering.">
+<style>
+:root{--bg:#fff8f0;--surface:#fff;--text:#2b1810;--muted:#6f5a4d;--brand:#b3261e;--accent:#e0a526;--border:#f0e1d0;--wa:#25d366;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1210;--surface:#251a16;--text:#f8ece2;--muted:#c2ab9b;--brand:#ff6b5e;--accent:#f2c14e;--border:#3a2a22}}
+:root[data-theme="dark"]{--bg:#1a1210;--surface:#251a16;--text:#f8ece2;--muted:#c2ab9b;--brand:#ff6b5e;--accent:#f2c14e;--border:#3a2a22}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--surface);border-bottom:1px solid var(--border);z-index:9}
+.bar{max-width:1000px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-weight:800;color:var(--brand);font-size:1.2rem}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:8px;color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem}
+nav a.on,nav a:hover{background:var(--bg);color:var(--brand)}
+main{max-width:1000px;margin:auto;padding:32px 20px 100px}
+.view{display:none}.view.on{display:block}
+.hero{padding:36px 0 20px}
+h1{font-size:clamp(2rem,6vw,3.1rem);line-height:1.15;margin:0 0 14px}
+h2{font-size:1.6rem;margin:0 0 12px}
+p{color:var(--muted);margin:0 0 14px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;border:0;font-size:1rem;cursor:pointer;margin:4px 8px 4px 0}
+.btn.wa{background:var(--wa);color:#073b1c}.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:20px 0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.1rem}.card p{margin:0}
+.ico{font-size:1.8rem;margin-bottom:8px}
+.price{color:var(--brand);font-weight:700;margin-top:6px!important}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0;text-align:center}
+.stats b{display:block;font-size:1.8rem;color:var(--accent)}.stats span{color:var(--muted);font-size:.9rem}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,textarea,select{width:100%;padding:11px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);font:inherit}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.3);text-decoration:none;font-size:1.7rem;z-index:20}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px 20px 90px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="logo">👑 King Dhaba</div>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<section class="view" id="home">
+<div class="hero">
+<h1>Authentic flavours, served with love.</h1>
+<p>Fresh ingredients, traditional recipes and warm hospitality. Dine in, take away or order from home.</p>
+<a class="btn wa" href="https://wa.me/919955748105?text=Hello%2C%20I%20want%20to%20order%20food." target="_blank" rel="noopener">Order on WhatsApp</a>
+<a class="btn ghost" href="#services">View menu</a>
+</div>
+<div class="stats"><div><b>10+</b><span>Years of taste</span></div><div><b>50+</b><span>Dishes</span></div><div><b>4.8★</b><span>Guest rating</span></div></div>
+<h2>Today’s favourites</h2>
+<div class="grid">
+<div class="card"><div class="ico">🍗</div><h3>Butter Chicken</h3><p>Creamy tomato gravy, tender chicken.</p></div>
+<div class="card"><div class="ico">🧀</div><h3>Paneer Tikka</h3><p>Smoky, spiced and grilled to perfection.</p></div>
+<div class="card"><div class="ico">🍚</div><h3>Hyderabadi Biryani</h3><p>Slow-cooked, aromatic basmati rice.</p></div>
+</div>
+</section>
+
+<section class="view" id="about">
+<h2>About us</h2>
+<p>King Dhaba began as a small family kitchen with one goal: to serve food that tastes like home. Today we cook every dish fresh, using hand-ground spices and quality ingredients.</p>
+<div class="grid">
+<div class="card"><h3>Fresh &amp; hygienic</h3><p>Daily fresh ingredients and a spotless kitchen.</p></div>
+<div class="card"><h3>Family recipes</h3><p>Traditional flavours passed down through generations.</p></div>
+<div class="card"><h3>Warm service</h3><p>Every guest is treated like family.</p></div>
+</div>
+</section>
+
+<section class="view" id="services">
+<h2>Menu &amp; services</h2>
+<p>Prices are samples. Tell us your own and we’ll update them.</p>
+<div class="grid">
+<div class="card"><div class="ico">🥘</div><h3>Veg Thali</h3><p>Dal, sabzi, roti, rice, sweet.</p><p class="price">₹180</p></div>
+<div class="card"><div class="ico">🍗</div><h3>Chicken Biryani</h3><p>With raita and salad.</p><p class="price">₹250</p></div>
+<div class="card"><div class="ico">🫓</div><h3>Butter Naan</h3><p>Fresh from the tandoor.</p><p class="price">₹40</p></div>
+<div class="card"><div class="ico">🥤</div><h3>Sweet Lassi</h3><p>Thick, chilled and creamy.</p><p class="price">₹70</p></div>
+</div>
+<h2 style="margin-top:28px">Our services</h2>
+<div class="grid">
+<div class="card"><div class="ico">🍽️</div><h3>Dine-in</h3><p>Comfortable family seating.</p></div>
+<div class="card"><div class="ico">🥡</div><h3>Takeaway</h3><p>Packed fresh, ready in minutes.</p></div>
+<div class="card"><div class="ico">🛵</div><h3>Home delivery</h3><p>Hot food at your door.</p></div>
+<div class="card"><div class="ico">🎉</div><h3>Catering</h3><p>Parties, weddings and events.</p></div>
+</div>
+<a class="btn wa" href="https://wa.me/919955748105?text=Hello%2C%20I%20want%20to%20see%20the%20full%20menu." target="_blank" rel="noopener">Ask for full menu</a>
+</section>
+
+<section class="view" id="contact">
+<h2>Contact &amp; order</h2>
+<p>Fill the form and it opens in WhatsApp, ready to send.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+<form class="card" id="orderForm">
+<label for="n">Name</label><input id="n" autocomplete="name" required>
+<label for="s">I want to</label>
+<select id="s"><option>Place an order</option><option>Book a table</option><option>Catering enquiry</option><option>Other</option></select>
+<label for="m">Details</label><textarea id="m" rows="4" placeholder="Dishes, quantity, date, time, address..." required></textarea>
+<p id="err" role="alert" style="color:#d9534f;margin:8px 0 0"></p>
+<button class="btn wa" type="submit" style="margin-top:12px">Send via WhatsApp</button>
+</form>
+<div class="card">
+<h3>Visit us</h3>
+<p>📞 +91 99557 48105<br>📍 Main Road, Your City<br>🕘 Daily, 11:00 AM – 11:00 PM</p>
+<a class="btn" href="tel:+919955748105">Call now</a>
+<a class="btn ghost" href="https://wa.me/919955748105" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</div>
+</section>
+</main>
+
+<a class="fab" href="https://wa.me/919955748105?text=Hello%21" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+<footer>© 2026 King Dhaba. All rights reserved.</footer>
+
+<script>
+var views=["home","about","services","contact"];
+function route(){
+  var h=(location.hash||"#home").slice(1);if(views.indexOf(h)<0)h="home";
+  views.forEach(function(v){document.getElementById(v).classList.toggle("on",v===h)});
+  document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);route();
+document.getElementById("orderForm").addEventListener("submit",function(event){
+  event.preventDefault();
+  var n=document.getElementById("n").value.trim(),m=document.getElementById("m").value.trim(),s=document.getElementById("s").value;
+  if(!n||!m){document.getElementById("err").textContent="Please add your name and details.";return}
+  document.getElementById("err").textContent="";
+  var t="Hello, I’m "+n+". "+s+": "+m;
+  window.open("https://wa.me/919955748105?text="+encodeURIComponent(t),"_blank","noopener,noreferrer");
+});
+</script>
+</body>
+</html>
